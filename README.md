@@ -220,3 +220,11 @@ This resource complements GNSF by letting you:
 - View firmware details before downloading
 
 ---
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
